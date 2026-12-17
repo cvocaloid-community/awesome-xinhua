@@ -1,1 +1,12 @@
 {"at":"2026-12-17T10:56:26Z","action":"radar-scan","scanned":0,"queued":0,"excluded":0,"skipped":0,"watermark":"2026-12-17"}
+{"at":"2026-12-17T12:30:33Z","action":"exclude","repo":"wgwang/awesome-LLMs-In-China","id":643696288,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T12:30:40Z","action":"exclude","repo":"crownpku/Awesome-Chinese-NLP","id":97191792,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T12:30:46Z","action":"exclude","repo":"czy1121/settingscompat","id":76095881,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:30:51Z","action":"exclude","repo":"hao14293/2021-Postgraduate-408","id":156070518,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:30:51Z","action":"exclude","repo":"mymusise/ChatGLM-Tuning","id":614922400,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:30:51Z","action":"exclude","repo":"online-pol-ads/FBPoliticalAds","id":139894451,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:30:51Z","action":"exclude","repo":"ouuan/Anti-YiGeDingLia","id":201583933,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:30:51Z","action":"exclude","repo":"wofly/xinhua","id":273440300,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:51Z","action":"exclude","repo":"jilijun2023/xinhua","id":990121357,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:51Z","action":"exclude","repo":"guanggustar/xinhua","id":317263795,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:30:51Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":10,"updated":0,"water":"2026-12-17"}

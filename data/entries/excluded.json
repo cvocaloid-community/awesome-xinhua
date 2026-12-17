@@ -1,4 +1,65 @@
 {
   "version": 1,
-  "entries": []
+  "entries": [
+    {
+      "id": 97191792,
+      "full_name": "crownpku/Awesome-Chinese-NLP",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 76095881,
+      "full_name": "czy1121/settingscompat",
+      "reason": "archived",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 317263795,
+      "full_name": "guanggustar/xinhua",
+      "reason": "empty repository",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 156070518,
+      "full_name": "hao14293/2021-Postgraduate-408",
+      "reason": "archived",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 990121357,
+      "full_name": "jilijun2023/xinhua",
+      "reason": "empty repository",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 614922400,
+      "full_name": "mymusise/ChatGLM-Tuning",
+      "reason": "archived",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 139894451,
+      "full_name": "online-pol-ads/FBPoliticalAds",
+      "reason": "archived",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 201583933,
+      "full_name": "ouuan/Anti-YiGeDingLia",
+      "reason": "archived",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 643696288,
+      "full_name": "wgwang/awesome-LLMs-In-China",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 273440300,
+      "full_name": "wofly/xinhua",
+      "reason": "empty repository",
+      "at": "2026-12-17"
+    }
+  ]
 }

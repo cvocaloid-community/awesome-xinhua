@@ -20,6 +20,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 1501515518,
+      "full_name": "gjianbo/zidian-data",
+      "reason": "empty repository",
+      "at": "2026-12-18"
+    },
+    {
       "id": 317263795,
       "full_name": "guanggustar/xinhua",
       "reason": "empty repository",
@@ -62,6 +68,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 58469357,
+      "full_name": "thuquant/awesome-quant",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-18"
+    },
+    {
       "id": 1069562334,
       "full_name": "tyang816/Awesome-TCM-LLM",
       "reason": "aggregator: README indexes many unrelated repositories",
@@ -78,6 +90,12 @@
       "full_name": "wofly/xinhua",
       "reason": "empty repository",
       "at": "2026-12-17"
+    },
+    {
+      "id": 302375024,
+      "full_name": "YSGStudyHards/DotNetGuide",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-18"
     }
   ]
 }

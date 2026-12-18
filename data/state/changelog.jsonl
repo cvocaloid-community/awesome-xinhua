@@ -17,3 +17,4 @@
 {"at":"2026-12-17T21:50:36Z","action":"exclude","repo":"jaywcjlove/handbook","id":44013098,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-17T21:50:38Z","action":"exclude","repo":"tyang816/Awesome-TCM-LLM","id":1069562334,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-17T21:50:48Z","action":"catalog-scan","scanned":175,"queued":0,"excluded":3,"updated":0,"water":"2026-12-17"}
+{"at":"2026-12-18T00:31:06Z","action":"radar-scan","scanned":39,"queued":0,"excluded":0,"skipped":38,"watermark":"2026-12-18"}

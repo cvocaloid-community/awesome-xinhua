@@ -92,6 +92,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 31522041,
+      "full_name": "vnpy/vnpy",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-19"
+    },
+    {
       "id": 643696288,
       "full_name": "wgwang/awesome-LLMs-In-China",
       "reason": "aggregator: README indexes many unrelated repositories",

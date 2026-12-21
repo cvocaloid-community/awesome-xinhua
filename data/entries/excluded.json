@@ -2,6 +2,12 @@
   "version": 1,
   "entries": [
     {
+      "id": 1505681242,
+      "full_name": "5prrw8nt6t-wq/Gulf-Brief",
+      "reason": "empty repository",
+      "at": "2026-12-21"
+    },
+    {
       "id": 681455868,
       "full_name": "andysingal/llm-course",
       "reason": "aggregator: README indexes many unrelated repositories",
@@ -77,6 +83,12 @@
       "id": 1505110135,
       "full_name": "ljg641/xinhua-bomb",
       "reason": "empty repository",
+      "at": "2026-12-21"
+    },
+    {
+      "id": 1199916658,
+      "full_name": "mliu98/awesome-human-distillation",
+      "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-21"
     },
     {

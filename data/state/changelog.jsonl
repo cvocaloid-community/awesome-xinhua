@@ -60,3 +60,4 @@
 {"at":"2026-12-21T14:25:58Z","action":"exclude","repo":"5prrw8nt6t-wq/Gulf-Brief","id":1505681242,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-21T14:25:58Z","action":"catalog-scan","scanned":167,"queued":0,"excluded":2,"updated":0,"water":"2026-12-21"}
 {"at":"2026-12-21T16:53:33Z","action":"radar-scan","scanned":9,"queued":0,"excluded":0,"skipped":9,"watermark":"2026-12-21"}
+{"at":"2026-12-21T23:34:13Z","action":"radar-scan","scanned":11,"queued":0,"excluded":0,"skipped":11,"watermark":"2026-12-21"}

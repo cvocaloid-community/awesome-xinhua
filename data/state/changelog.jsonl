@@ -53,3 +53,5 @@
 {"at":"2026-12-20T21:09:51Z","action":"catalog-scan","scanned":172,"queued":0,"excluded":0,"updated":0,"water":"2026-12-20"}
 {"at":"2026-12-20T21:32:16Z","action":"radar-scan","scanned":17,"queued":0,"excluded":0,"skipped":16,"watermark":"2026-12-20"}
 {"at":"2026-12-21T01:14:24Z","action":"radar-scan","scanned":17,"queued":0,"excluded":0,"skipped":16,"watermark":"2026-12-21"}
+{"at":"2026-12-21T04:17:26Z","action":"exclude","repo":"ljg641/xinhua-bomb","id":1505110135,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-21T04:17:26Z","action":"catalog-scan","scanned":174,"queued":0,"excluded":1,"updated":0,"water":"2026-12-21"}

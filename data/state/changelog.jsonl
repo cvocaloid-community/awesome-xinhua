@@ -69,3 +69,11 @@
 {"at":"2026-12-22T22:47:24Z","action":"catalog-scan","scanned":183,"queued":0,"excluded":0,"updated":0,"water":"2026-12-22"}
 {"at":"2026-12-23T01:21:07Z","action":"radar-scan","scanned":7,"queued":0,"excluded":0,"skipped":7,"watermark":"2026-12-23"}
 {"at":"2026-12-23T02:11:47Z","action":"catalog-scan","scanned":183,"queued":0,"excluded":0,"updated":0,"water":"2026-12-23"}
+{"at":"2026-12-23T02:18:52Z","action":"exclude","repo":"Cyletix/CyIME","id":1381061871,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-23T02:18:53Z","action":"exclude","repo":"zhuima/awesome-cloudflare","id":783124783,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-23T02:18:53Z","action":"exclude","repo":"fluffos/mudlibs","id":1308441030,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-23T02:19:04Z","action":"exclude","repo":"im-ix/china-history-textbook","id":1507980440,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-23T02:19:04Z","action":"exclude","repo":"zb1005/make-t","id":1506643629,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-23T02:19:04Z","action":"exclude","repo":"liwl/gb28181-platform","id":1507946707,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-23T02:19:04Z","action":"exclude","repo":"ShellMonster/huaxia-2048-jev","id":1507998310,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-23T02:19:04Z","action":"catalog-scan","scanned":207,"queued":0,"excluded":7,"updated":0,"water":"2026-12-23"}

@@ -26,6 +26,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 1381061871,
+      "full_name": "Cyletix/CyIME",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-23"
+    },
+    {
       "id": 76095881,
       "full_name": "czy1121/settingscompat",
       "reason": "archived",
@@ -36,6 +42,12 @@
       "full_name": "daliansky/Hackintosh",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-17"
+    },
+    {
+      "id": 1308441030,
+      "full_name": "fluffos/mudlibs",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-23"
     },
     {
       "id": 1501515518,
@@ -62,6 +74,12 @@
       "at": "2026-12-19"
     },
     {
+      "id": 1507980440,
+      "full_name": "im-ix/china-history-textbook",
+      "reason": "empty repository",
+      "at": "2026-12-23"
+    },
+    {
       "id": 44013098,
       "full_name": "jaywcjlove/handbook",
       "reason": "aggregator: README indexes many unrelated repositories",
@@ -78,6 +96,12 @@
       "full_name": "libxengine/XEngine_HXGrabVotes",
       "reason": "archived",
       "at": "2026-12-19"
+    },
+    {
+      "id": 1507946707,
+      "full_name": "liwl/gb28181-platform",
+      "reason": "empty repository",
+      "at": "2026-12-23"
     },
     {
       "id": 1505110135,
@@ -116,6 +140,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 1507998310,
+      "full_name": "ShellMonster/huaxia-2048-jev",
+      "reason": "empty repository",
+      "at": "2026-12-23"
+    },
+    {
       "id": 58469357,
       "full_name": "thuquant/awesome-quant",
       "reason": "aggregator: README indexes many unrelated repositories",
@@ -150,6 +180,18 @@
       "full_name": "YSGStudyHards/DotNetGuide",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-18"
+    },
+    {
+      "id": 1506643629,
+      "full_name": "zb1005/make-t",
+      "reason": "empty repository",
+      "at": "2026-12-23"
+    },
+    {
+      "id": 783124783,
+      "full_name": "zhuima/awesome-cloudflare",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-23"
     }
   ]
 }

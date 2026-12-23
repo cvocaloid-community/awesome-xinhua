@@ -44,6 +44,24 @@
       "at": "2026-12-17"
     },
     {
+      "id": 415843768,
+      "full_name": "erbanku/awesome",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-23"
+    },
+    {
+      "id": 162015573,
+      "full_name": "EvanLi/Github-Ranking",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-23"
+    },
+    {
+      "id": 511672230,
+      "full_name": "FCG-Translators/FundamentalsOfComputerGraphics-CN",
+      "reason": "archived",
+      "at": "2026-12-23"
+    },
+    {
       "id": 1308441030,
       "full_name": "fluffos/mudlibs",
       "reason": "aggregator: README indexes many unrelated repositories",

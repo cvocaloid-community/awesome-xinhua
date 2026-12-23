@@ -77,3 +77,7 @@
 {"at":"2026-12-23T02:19:04Z","action":"exclude","repo":"liwl/gb28181-platform","id":1507946707,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-23T02:19:04Z","action":"exclude","repo":"ShellMonster/huaxia-2048-jev","id":1507998310,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-23T02:19:04Z","action":"catalog-scan","scanned":207,"queued":0,"excluded":7,"updated":0,"water":"2026-12-23"}
+{"at":"2026-12-23T04:58:39Z","action":"exclude","repo":"FCG-Translators/FundamentalsOfComputerGraphics-CN","id":511672230,"reason":"archived","actor":"automation"}
+{"at":"2026-12-23T04:58:39Z","action":"exclude","repo":"EvanLi/Github-Ranking","id":162015573,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-23T04:58:41Z","action":"exclude","repo":"erbanku/awesome","id":415843768,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-23T04:58:42Z","action":"catalog-scan","scanned":125,"queued":0,"excluded":3,"updated":0,"water":"2026-12-23"}

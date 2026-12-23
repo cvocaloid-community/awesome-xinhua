@@ -82,3 +82,4 @@
 {"at":"2026-12-23T04:58:41Z","action":"exclude","repo":"erbanku/awesome","id":415843768,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-23T04:58:42Z","action":"catalog-scan","scanned":125,"queued":0,"excluded":3,"updated":0,"water":"2026-12-23"}
 {"at":"2026-12-23T08:44:44Z","action":"radar-scan","scanned":18,"queued":0,"excluded":0,"skipped":15,"watermark":"2026-12-23"}
+{"at":"2026-12-23T13:13:05Z","action":"catalog-scan","scanned":161,"queued":0,"excluded":0,"updated":0,"water":"2026-12-23"}

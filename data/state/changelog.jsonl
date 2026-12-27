@@ -111,3 +111,7 @@
 {"at":"2026-12-27T00:42:16Z","action":"radar-scan","scanned":37,"queued":0,"excluded":0,"skipped":35,"watermark":"2026-12-27"}
 {"at":"2026-12-27T04:37:58Z","action":"catalog-scan","scanned":187,"queued":0,"excluded":0,"updated":0,"water":"2026-12-27"}
 {"at":"2026-12-27T07:08:53Z","action":"radar-scan","scanned":30,"queued":0,"excluded":0,"skipped":30,"watermark":"2026-12-27"}
+{"at":"2026-12-27T12:44:57Z","action":"exclude","repo":"international-explore/awesome-privacy-chinese","id":483154220,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-27T12:45:03Z","action":"exclude","repo":"Gracker/awesome-android-ai-dev-sources","id":19644242,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-27T12:45:08Z","action":"exclude","repo":"MiShenng/douyin_mainstream_media_clickbait","id":1513708738,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-27T12:45:08Z","action":"catalog-scan","scanned":170,"queued":0,"excluded":3,"updated":0,"water":"2026-12-27"}

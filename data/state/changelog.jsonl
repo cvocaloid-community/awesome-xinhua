@@ -125,3 +125,12 @@
 {"at":"2026-12-28T16:46:15Z","action":"radar-scan","scanned":48,"queued":0,"excluded":0,"skipped":47,"watermark":"2026-12-28"}
 {"at":"2026-12-29T01:05:20Z","action":"radar-scan","scanned":28,"queued":0,"excluded":0,"skipped":27,"watermark":"2026-12-29"}
 {"at":"2026-12-29T01:32:16Z","action":"catalog-scan","scanned":197,"queued":0,"excluded":0,"updated":0,"water":"2026-12-29"}
+{"at":"2026-12-29T02:22:03Z","action":"exclude","repo":"ShuaixinHuang/awesome-robotics","id":1366351614,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-29T02:22:06Z","action":"exclude","repo":"DarkHS-Sky/DarkHS-Sky","id":437439823,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-29T02:22:06Z","action":"exclude","repo":"guangzhang469-netizen/liuyao-game","id":1515928831,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-29T02:22:06Z","action":"exclude","repo":"liuyi-cui/2027-thesis-checklist-ai-disclosure","id":1515946270,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-29T02:22:06Z","action":"exclude","repo":"WuNein/NETSIMD","id":1515916468,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-29T02:22:06Z","action":"exclude","repo":"ssign9327/apple-developer-account-checklist","id":1515935266,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-29T02:22:06Z","action":"exclude","repo":"yansuan0713/two-capitals-evening-drum","id":1515954928,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-29T02:22:06Z","action":"exclude","repo":"chengrui1120/Citeora-Windows","id":1515943338,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-29T02:22:06Z","action":"catalog-scan","scanned":217,"queued":0,"excluded":8,"updated":0,"water":"2026-12-29"}

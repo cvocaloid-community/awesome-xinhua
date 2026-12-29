@@ -62,6 +62,24 @@
       "at": "2026-12-29"
     },
     {
+      "id": 319210059,
+      "full_name": "datawhalechina/fantastic-matplotlib",
+      "reason": "archived",
+      "at": "2026-12-29"
+    },
+    {
+      "id": 279465201,
+      "full_name": "datawhalechina/hands-on-data-analysis",
+      "reason": "archived",
+      "at": "2026-12-29"
+    },
+    {
+      "id": 231056396,
+      "full_name": "datawhalechina/team-learning",
+      "reason": "archived",
+      "at": "2026-12-29"
+    },
+    {
       "id": 415843768,
       "full_name": "erbanku/awesome",
       "reason": "aggregator: README indexes many unrelated repositories",
@@ -194,6 +212,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 296198484,
+      "full_name": "NodeBE4/impact",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-29"
+    },
+    {
       "id": 139894451,
       "full_name": "online-pol-ads/FBPoliticalAds",
       "reason": "archived",
@@ -204,6 +228,24 @@
       "full_name": "ouuan/Anti-YiGeDingLia",
       "reason": "archived",
       "at": "2026-12-17"
+    },
+    {
+      "id": 1516724439,
+      "full_name": "PublicInfo5298/telegram-channels-english",
+      "reason": "empty repository",
+      "at": "2026-12-29"
+    },
+    {
+      "id": 1516723916,
+      "full_name": "PublicInfo5298/telegram-channels-jianti-zhongwen",
+      "reason": "empty repository",
+      "at": "2026-12-29"
+    },
+    {
+      "id": 1516724752,
+      "full_name": "PublicInfo5298/telegram-channels-zhongguo",
+      "reason": "empty repository",
+      "at": "2026-12-29"
     },
     {
       "id": 1507998310,

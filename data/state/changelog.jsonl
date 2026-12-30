@@ -147,3 +147,7 @@
 {"at":"2026-12-29T22:42:48Z","action":"radar-scan","scanned":39,"queued":0,"excluded":0,"skipped":38,"watermark":"2026-12-29"}
 {"at":"2026-12-29T23:10:47Z","action":"catalog-scan","scanned":186,"queued":0,"excluded":0,"updated":0,"water":"2026-12-29"}
 {"at":"2026-12-30T03:30:16Z","action":"radar-scan","scanned":41,"queued":0,"excluded":0,"skipped":40,"watermark":"2026-12-30"}
+{"at":"2026-12-30T05:12:44Z","action":"exclude","repo":"datawhalechina/machine-learning-toy-code","id":386525678,"reason":"archived","actor":"automation"}
+{"at":"2026-12-30T05:12:53Z","action":"exclude","repo":"datawhalechina/what-is-vs","id":730104587,"reason":"archived","actor":"automation"}
+{"at":"2026-12-30T05:12:57Z","action":"exclude","repo":"datawhalechina/statistical-learning-method-solutions-manual","id":237557221,"reason":"archived","actor":"automation"}
+{"at":"2026-12-30T05:12:57Z","action":"catalog-scan","scanned":192,"queued":0,"excluded":3,"updated":0,"water":"2026-12-30"}
